@@ -1,0 +1,19 @@
+{
+  "name": "jwt-auth-lab4-variant8",
+  "version": "1.0.0",
+  "description": "JWT auth (access + refresh), MSSQL, variant 8: refresh token bound to User-Agent",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "smoke": "node test/smoke.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "sequelize": "^6.37.3",
+    "tedious": "^18.2.0"
+  }
+}
